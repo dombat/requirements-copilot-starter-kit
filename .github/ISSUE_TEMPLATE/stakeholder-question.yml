@@ -1,0 +1,47 @@
+name: Stakeholder question
+description: An open question about requirements that needs a stakeholder's answer.
+title: "[Q] "
+labels: ["requirements", "question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: Write it so the stakeholder can answer without extra context.
+    validations:
+      required: true
+  - type: input
+    id: related
+    attributes:
+      label: Related IDs
+      placeholder: REQ-007, US-015
+    validations:
+      required: true
+  - type: dropdown
+    id: ask
+    attributes:
+      label: Who should answer
+      options:
+        - Product owner
+        - Legal / compliance
+        - Security
+        - Operations
+        - Customer service
+        - Accessibility lead
+        - Architecture
+        - Other (say below)
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why this matters and what is blocked until it's answered.
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - High
+        - Medium
+        - Low
