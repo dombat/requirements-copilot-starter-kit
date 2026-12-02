@@ -6,6 +6,12 @@ argument-hint: "[requirements file] or [change: REQ-ID and the new wording]"
 
 # Trace requirements
 
+<!--
+This material is provided for illustrative and educational purposes only.
+It is supplied "as is", without warranty of any kind, express or implied,
+including warranties of merchantability, fitness for a particular purpose or non-infringement.
+-->
+
 This skill has two modes. Use **Change impact** when the user describes a change to a requirement; otherwise use **Build the trace**.
 
 ## Mode 1: Build the trace

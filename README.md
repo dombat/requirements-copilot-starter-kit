@@ -1,5 +1,11 @@
 # Requirements engineering with GitHub Copilot: starter kit
 
+<!--
+This material is provided for illustrative and educational purposes only.
+It is supplied "as is", without warranty of any kind, express or implied,
+including warranties of merchantability, fitness for a particular purpose or non-infringement.
+-->
+
 Everything from the webinar, ready to copy into a repository. It turns GitHub Copilot into a requirements partner that drafts, challenges and traces requirements, while people stay in charge of every decision.
 
 **No MCP servers or Copilot Spaces needed.** Everything here is plain files in your repository.

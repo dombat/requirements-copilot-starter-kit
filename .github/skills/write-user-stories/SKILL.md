@@ -6,6 +6,12 @@ argument-hint: "[requirement IDs or requirements file, for example REQ-004 REQ-0
 
 # Write user stories and acceptance criteria
 
+<!--
+This material is provided for illustrative and educational purposes only.
+It is supplied "as is", without warranty of any kind, express or implied,
+including warranties of merchantability, fitness for a particular purpose or non-infringement.
+-->
+
 ## Steps
 
 1. **Read the requirements** the user names (IDs or a file). Also read `requirements/glossary.md` and `requirements/templates/user-story-template.md`. If the user names nothing, ask which requirements to use.

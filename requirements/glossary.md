@@ -1,5 +1,14 @@
 # Glossary
 
+<!--
+This material is provided for illustrative and educational purposes only.
+It is supplied "as is", without warranty of any kind, express or implied,
+including warranties of merchantability, fitness for a particular purpose or non-infringement.
+
+Last changed: 2026-12-02
+Change log: 2026-12-02 | IDs: None | Added the example-use and warranty disclaimer.
+-->
+
 One agreed meaning for each term. Copilot reads this file, so keep it current. Add your own domain terms and delete the BookIt examples when you adopt this kit.
 
 | Term | Definition | Notes |

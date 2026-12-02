@@ -6,6 +6,12 @@ argument-hint: "[requirements file, for example requirements/booking.md]"
 
 # Gap analysis
 
+<!--
+This material is provided for illustrative and educational purposes only.
+It is supplied "as is", without warranty of any kind, express or implied,
+including warranties of merchantability, fitness for a particular purpose or non-infringement.
+-->
+
 A quick, repeatable gap check. For a deeper review, switch to the **Requirements Reviewer** agent in the agents dropdown, which uses the same lenses with read-only tools.
 
 ## Rules

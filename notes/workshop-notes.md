@@ -1,5 +1,11 @@
 # BookIt discovery workshop: raw notes
 
+<!--
+This material is provided for illustrative and educational purposes only.
+It is supplied "as is", without warranty of any kind, express or implied,
+including warranties of merchantability, fitness for a particular purpose or non-infringement.
+-->
+
 *Sample data for the starter kit. Fictional and anonymised. Roles only, no names.*
 
 Attendees: Product owner, Customer service manager, Operations lead, Legal adviser, Branch manager (North region), Accessibility lead, Developer (lead).

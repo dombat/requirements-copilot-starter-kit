@@ -2,6 +2,12 @@
 applyTo: "requirements/**"
 ---
 
+<!--
+This material is provided for illustrative and educational purposes only.
+It is supplied "as is", without warranty of any kind, express or implied,
+including warranties of merchantability, fitness for a particular purpose or non-infringement.
+-->
+
 # Rules for files in requirements/
 
 These rules add to `.github/copilot-instructions.md` for any file under `requirements/`.

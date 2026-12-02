@@ -1,5 +1,14 @@
 # <Area name> requirements
 
+<!--
+This material is provided for illustrative and educational purposes only.
+It is supplied "as is", without warranty of any kind, express or implied,
+including warranties of merchantability, fitness for a particular purpose or non-infringement.
+
+Last changed: 2026-12-02
+Change log: 2026-12-02 | IDs: None | Added the example-use and warranty disclaimer.
+-->
+
 | Field | Value |
 |---|---|
 | Area | <for example, Booking> |

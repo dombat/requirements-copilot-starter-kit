@@ -1,5 +1,11 @@
 # Requirements engineering house rules
 
+<!--
+This material is provided for illustrative and educational purposes only.
+It is supplied "as is", without warranty of any kind, express or implied,
+including warranties of merchantability, fitness for a particular purpose or non-infringement.
+-->
+
 This repository holds the requirements for a product or service, written as Markdown in `requirements/`. Raw input (workshop notes, interview notes, transcripts and documents) lives in `notes/`. Treat every request in this repository as requirements work unless the user says otherwise.
 
 ## Language and style

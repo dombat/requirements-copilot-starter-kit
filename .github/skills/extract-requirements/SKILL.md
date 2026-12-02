@@ -6,6 +6,12 @@ argument-hint: "[notes file, for example notes/workshop-notes.md]"
 
 # Extract requirements
 
+<!--
+This material is provided for illustrative and educational purposes only.
+It is supplied "as is", without warranty of any kind, express or implied,
+including warranties of merchantability, fitness for a particular purpose or non-infringement.
+-->
+
 Turn raw input into a structured requirements file that follows the house rules in `.github/copilot-instructions.md` and the file rules in `.github/instructions/requirements.instructions.md`.
 
 ## Steps
